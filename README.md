@@ -4,7 +4,7 @@
 
 ## Tech Stack
 
-- Next.js, PostgreSQL, Drizzle ORM, Trigger.dev, Browserbase, Resend, React Flow, Liveblocks, Tailwind CSS, shadcn/ui
+- Next.js, Trigger.dev, Browserbase, PostgreSQL, Drizzle ORM, React Flow, shadcn/ui, Tailwind CSS
 
 ## Features
 
