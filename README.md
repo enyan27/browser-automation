@@ -1,10 +1,10 @@
-# Browser Automation
+# Browser Workflows
 
-- A platform for automating web navigation, interaction, data extraction and browser-based workflows
+- An n8n-inspired workflow automation application that allows users to build and execute workflows powered by AI agents through cloud-based browser automation
 
 ## Tech Stack
 
-- Next.js, Trigger.dev, Browserbase, PostgreSQL, Drizzle ORM, React Flow, shadcn/ui, Tailwind CSS
+- Next.js, TypeScript, Trigger.dev, Browserbase, Stagehand, PostgreSQL, Drizzle ORM, React Flow, shadcn/ui, Tailwind CSS
 
 ## Features
 
@@ -30,10 +30,10 @@ Here are some screenshots showcasing the application
 
 ```bash
 # Clone the repository
-git clone https://github.com/enyan27/browser-automation.git
+git clone https://github.com/enyan27/browser-workflows.git
 
 # Navigate to the project directory
-cd browser-automation
+cd browser-workflows
 
 # Install dependencies
 pnpm install
